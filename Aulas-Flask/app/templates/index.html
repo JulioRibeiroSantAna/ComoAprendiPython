@@ -1,0 +1,150 @@
+{% extends "base.html" %}
+
+{% block title %}{{ super() }} - Index{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<div class="container py-5">
+
+<div class="p-5 mb-4 bg-primary text-white rounded-4 shadow">
+
+<div class="container-fluid py-3">
+
+<h1 class="display-5 fw-bold">
+Sistema de Estudos Flask
+</h1>
+
+<p class="col-md-8 fs-5">
+Página criada apenas com Bootstrap para praticar Flask, formulários e autenticação.
+</p>
+
+<a href="#cadastro" class="btn btn-light btn-lg">
+Começar
+</a>
+
+</div>
+</div>
+
+
+<!-- CARDS -->
+<div class="row text-center g-4 mb-5">
+
+<div class="col-md-4">
+<div class="card shadow-sm h-100">
+<div class="card-body">
+<h5 class="card-title">Flask</h5>
+<p class="card-text">
+Aprenda a criar aplicações web em Python.
+</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow-sm h-100">
+<div class="card-body">
+<h5 class="card-title">Bootstrap</h5>
+<p class="card-text">
+Crie layouts modernos sem precisar de CSS.
+</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow-sm h-100">
+<div class="card-body">
+<h5 class="card-title">Login System</h5>
+<p class="card-text">
+Implemente autenticação com banco de dados.
+</p>
+</div>
+</div>
+</div>
+
+</div>
+
+
+<!-- LOGIN E CADASTRO -->
+<div class="row g-4">
+
+<!-- LOGIN -->
+<div class="col-md-6" id="login">
+
+<div class="card shadow-lg">
+
+<div class="card-header bg-dark text-white">
+<h4 class="mb-0">Login</h4>
+</div>
+
+<div class="card-body">
+
+<form method="POST" action="/login">
+
+<div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Senha</label>
+<input type="password" class="form-control" required>
+</div>
+
+<button class="btn btn-dark w-100">
+Entrar
+</button>
+
+</form>
+
+</div>
+</div>
+
+</div>
+
+
+<!-- CADASTRO -->
+<div class="col-md-6" id="cadastro">
+
+<div class="card shadow-lg">
+
+<div class="card-header bg-success text-white">
+<h4 class="mb-0">Criar Conta</h4>
+</div>
+
+<div class="card-body">
+
+<form method="POST" action="/cadastro">
+
+<div class="mb-3">
+<label class="form-label">Nome</label>
+<input type="text" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">Senha</label>
+<input type="password" class="form-control" required>
+</div>
+
+<button class="btn btn-success w-100">
+Cadastrar
+</button>
+
+</form>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

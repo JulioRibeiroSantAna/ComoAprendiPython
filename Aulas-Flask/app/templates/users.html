@@ -1,0 +1,14 @@
+{% for user in users %}
+
+<p>
+ID: {{ user.id }} <br>
+Username: {{ user.username }}
+
+<a href="/users/update/{{ user.id }}">Editar</a>
+<a href="/users/delete/{{ user.id }}">Excluir</a>
+
+</p>
+
+<hr>
+
+{% endfor %}
