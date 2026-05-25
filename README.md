@@ -1,6 +1,6 @@
 # Resumo dos Estudos
 
-Este repositório contém exercícios e projetos estudados em Python. Abaixo está o resumo do que foi estudado em cada pasta e arquivo principal.
+Este repositório contém exercícios e projetos estudados em Python. Abaixo está o resumo do que foi estudado
 
 ## Aulas-Alura
 
